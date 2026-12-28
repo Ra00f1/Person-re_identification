@@ -1,0 +1,9 @@
+# Install torch and torchvision first, with CUDA: https://pytorch.org/get-started/locally/
+torch
+torchvision
+numpy
+scipy
+opencv-python
+matplotlib
+# live.py only
+ultralytics

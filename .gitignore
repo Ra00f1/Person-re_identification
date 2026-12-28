@@ -204,3 +204,10 @@ Person-re_identification/Data/triplets
 *.index
 *.data-00000-of-00001
 *.pyc
+
+# Dataset: research use only, never commit
+i-LIDS-VID/
+train-test people splits/
+
+checkpoints/
+!assets/*.png
